@@ -1,6 +1,6 @@
 module github.com/x86taka/xdp-navt
 
-go 1.22
+go 1.26
 
 require (
 	github.com/cilium/ebpf v0.12.3
@@ -8,7 +8,7 @@ require (
 	github.com/google/gopacket v1.1.19
 	github.com/pkg/errors v0.9.1
 	github.com/urfave/cli v1.22.17
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.0
 	github.com/vishvananda/netlink v1.3.1
 )
 
