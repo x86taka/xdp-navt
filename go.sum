@@ -60,6 +60,7 @@ github.com/urfave/cli/v3 v3.15.1/go.mod h1:46u8vEChwARuHoD5yXzYNOFNgcle005IZDuze
 github.com/urfave/cli/v3 v3.15.2/go.mod h1:46u8vEChwARuHoD5yXzYNOFNgcle005IZDuzevnAdvo=
 github.com/urfave/cli/v3 v3.16.0/go.mod h1:46u8vEChwARuHoD5yXzYNOFNgcle005IZDuzevnAdvo=
 github.com/urfave/cli/v3 v3.16.1/go.mod h1:46u8vEChwARuHoD5yXzYNOFNgcle005IZDuzevnAdvo=
+github.com/urfave/cli/v3 v3.16.2/go.mod h1:46u8vEChwARuHoD5yXzYNOFNgcle005IZDuzevnAdvo=
 github.com/vishvananda/netlink v1.1.0 h1:1iyaYNBLmP6L0220aDnYQpo1QEV4t4hJ+xEEhhJH8j0=
 github.com/vishvananda/netlink v1.1.0/go.mod h1:cTgwzPIzzgDAYoQrMm0EdrjRUBkTqKYppBueQtXaqoE=
 github.com/vishvananda/netlink v1.3.1 h1:3AEMt62VKqz90r0tmNhog0r/PpWKmrEShJU0wJW6bV0=
